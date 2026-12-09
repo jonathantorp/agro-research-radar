@@ -1,8 +1,8 @@
 {
   "status": "error",
-  "last_attempt": "2026-12-03",
+  "last_attempt": "2026-12-09",
   "last_success": null,
-  "window_start": "2026-09-03",
-  "window_end": "2026-12-03",
-  "message": "Robots.txt ikke tilgængelig (HTTP 404), scraping afbrydes"
+  "window_start": "2026-09-09",
+  "window_end": "2026-12-09",
+  "message": "Robots.txt ikke tilgængelig (HTTP 403), scraping afbrydes"
 }
